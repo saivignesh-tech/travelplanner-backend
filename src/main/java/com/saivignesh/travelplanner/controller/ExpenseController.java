@@ -1,5 +1,5 @@
 package com.saivignesh.travelplanner.controller;
-
+import org.springframework.web.bind.annotation.CrossOrigin;
 import com.saivignesh.travelplanner.model.Expense;
 import com.saivignesh.travelplanner.model.Trip;
 import com.saivignesh.travelplanner.repository.ExpenseRepository;
@@ -10,9 +10,11 @@ import com.saivignesh.travelplanner.service.ExpenseService;
 import java.util.Map;
 import java.util.List;
 
+@CrossOrigin(origins = "*") 
 @RestController
 @RequestMapping("/api/trips/{tripId}/expenses")
 public class ExpenseController {
+    // ... your existing code ...
 
     @Autowired
     private TripRepository tripRepository;

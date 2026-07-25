@@ -25,4 +25,10 @@ public class TripController {
     public List<Trip> getAllTrips() {
         return tripRepository.findAll();
     }
+    @GetMapping("/{id}")
+public ResponseEntity<Trip> getTripById(@PathVariable Long id) {
+    return tripRepository.findById(id)
+            .map(ResponseEntity::ok)
+            .orElse(ResponseEntity.notFound().build());
+}
 }

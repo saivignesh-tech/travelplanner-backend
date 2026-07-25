@@ -4,6 +4,7 @@ import com.saivignesh.travelplanner.model.Trip;
 import com.saivignesh.travelplanner.repository.TripRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.http.ResponseEntity;
 
 import java.util.List;
 
